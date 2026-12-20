@@ -35,7 +35,8 @@ function formatGeminiError(err: unknown): { status: number; message: string; nee
   if (!process.env.GEMINI_API_KEY) {
     return {
       status: 500,
-      message: 'GEMINI_API_KEY is not configured. Add it in Settings > Secrets to enable AI studio features.',
+      message:
+        'All video, audio, timeline, Relight, text, subtitle, and export tools work 100% free without a key. For AI features, add a free GEMINI_API_KEY (from aistudio.google.com/apikey) to your .env file or AI Studio Secrets.',
     };
   }
   if (raw.includes('API_KEY_INVALID') || raw.includes('PERMISSION_DENIED') || anyErr?.status === 403) {
