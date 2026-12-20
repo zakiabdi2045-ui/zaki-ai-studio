@@ -1,0 +1,6 @@
+{
+  "name": "ZAKI Video Editor",
+  "description": "All-in-one video, audio, film summarization, script writing, subtitle, and voice production editor in Somali and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

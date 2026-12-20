@@ -1,0 +1,66 @@
+import { StudioProject } from '../types/studio';
+
+export function createInitialDemoProject(name = 'Untitled Project'): StudioProject {
+  const now = new Date().toISOString();
+  return {
+    id: `proj_${Date.now().toString(36)}`,
+    name,
+    updatedAt: now,
+    aspectRatio: '16:9',
+    fps: 30,
+    colorGrade: 'natural',
+    colorAdjustments: {
+      brightness: 100,
+      contrast: 100,
+      saturation: 100,
+      temperature: 0,
+      vignette: 0,
+      bgRemovalStrength: 0,
+      bgRemovalColor: '#00ff00',
+    },
+    showSubtitles: true,
+    mediaLibrary: [],
+    videoClips: [],
+    textOverlays: [],
+    audioTracks: [
+      {
+        id: 'trk_vo',
+        name: 'Voice-Over',
+        kind: 'voiceover',
+        volume: 1.0,
+        muted: false,
+        solo: false,
+        noiseReduction: true,
+        voiceEnhance: true,
+        pan: 0,
+      },
+      {
+        id: 'trk_music',
+        name: 'Score / Music',
+        kind: 'music',
+        volume: 0.7,
+        muted: false,
+        solo: false,
+        noiseReduction: false,
+        voiceEnhance: false,
+        pan: 0,
+      },
+      {
+        id: 'trk_sfx',
+        name: 'Ambience / SFX',
+        kind: 'sfx',
+        volume: 0.5,
+        muted: false,
+        solo: false,
+        noiseReduction: true,
+        voiceEnhance: false,
+        pan: 0,
+      },
+    ],
+    audioClips: [],
+    subtitles: [],
+    summary: null,
+    script: null,
+    generatedDesigns: [],
+  };
+}
